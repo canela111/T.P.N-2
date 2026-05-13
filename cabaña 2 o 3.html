@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- codificación de caracteres -->
+        <meta charset="UTF-8" />
+        <!-- escala y ajusta la pagina para cuando se use en dispositivos moviles -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Trabajo Práctino N°2</title>
+        <meta name="Description" content="cabañas sql"/>
+        <style>
+            /* hago que el encabezado sea de color, decido la distanica entre los datos, digo que esten uno al lado del otro, que haya uno a la izuierda y el resto a la derecha y que todos esten a la mismo altura */
+            nav {
+                background-color: #e34f4f;
+                padding: 8px 24px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            /* Defino color y tamaño de mi 'logo' Cabaña sql */
+            .logo {
+                color: white;
+                font-size: 28px;
+            }
+            /* pongo un link al lado del otro con esa distancia */
+            .links {
+                display: flex;
+                gap: 32px;
+            }
+            /* aplica style a los a dento del nav */
+            nav a {
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 20px;
+            }
+            .footer {
+                display: flex;
+                background-color: #e34f4f;
+                justify-content: space-between;
+                align-items: center;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div>
+                    <img src="./assets/logo.jpg" height="75" alt="logo">
+                    <span class="logo">Cabaña sql</span>
+                </div>
+                <div class="links">
+                    <a href="./cabañas2.html#complejo">El Complejo</a>
+                    <a href="./cabañas2.html#ubicacion">Ubicación</a>
+                    <a href="./cabañas2.html#cabañas">Las Cabañas</a>
+                    <a href="./cabañas2.html#consultas">Consultas</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <h2>Cabañas para 2 y 3 personas</h2>
+            <table width="100%">
+                <tr>
+                    <td rowspan="2" colspan="2"><img src="./assets/cabaña2.jpg" width="100%"></td>
+                    <td><img src="./assets/cabaña2.2.jpg" width="100%"></td>
+                    <td><img src="./assets/cabaña2.3.jpg" width="100%"></td>
+                </tr>
+                <tr>
+                    <td><img src="./assets/cabaña2.4.jpg" width="100%"></td>
+                    <td><img src="./assets/cabaña2.2.jpg" width="100%"></td>
+                </tr>
+            </table>
+            <h3>La cabaña es ideal para 2 o 3 personas</h3>
+            <h4>¿Que vas a encontrar en la cabaña?</h4>
+            <p><b>En nuestra cabaña vas a encontrar cocina y vajilla completa, heladera, microondas, 2 TVs pantalla plana, baño con ducha (la cabaña<br>
+                para 5 personas cuenta con dos baños, uno con bañera),secador de cabello, cofre de seguridad, WiFi, ropa blanca y servicio de<br>
+                mucama diario</b></p>
+            <p><b>Servicion opcionales</b></p>
+            <ul>
+                <li>Lavanderia</li>
+                <li>Uso de quincho</li>
+                <li>Traslados</li>
+                <li>Baby sitter</li>
+            </ul>
+            <footer class="footer">
+                <div>
+                    <h2>SQL</h2>
+                </div>
+                <div>
+                    <ul>
+                        <h3>Contacto</h3>
+                        <table>
+                            <tr>
+                                <td>Cabañas@sma.com.ar</td>
+                                <td>2944 -202020</td>
+                            </tr>
+                            <tr>
+                                <td>2944 -202020</td>
+                                <td>Coronel Diaz 1156</td>
+                            </tr>
+                        </table>
+                    </ul>
+                </div>
+            </footer>
+        </main>
+    </body>
+</html>

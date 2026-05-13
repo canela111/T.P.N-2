@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- codificación de caracteres -->
+        <meta charset="UTF-8" />
+        <!-- escala y ajusta la pagina para cuando se use en dispositivos moviles -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Trabajo Práctino N°2</title>
+        <meta name="Description" content="cabañas sql"/>
+        <style>
+            /* hago que el encabezado sea de color, decido la distanica entre los datos, digo que esten uno al lado del otro, que haya uno a la izuierda y el resto a la derecha y que todos esten a la mismo altura */
+            nav {
+                background-color: #e34f4f;
+                padding: 8px 24px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            /* Defino color y tamaño de mi 'logo' Cabaña sql */
+            .logo {
+                color: white;
+                font-size: 28px;
+            }
+            /* pongo un link al lado del otro con esa distancia */
+            .links {
+                display: flex;
+                gap: 32px;
+            }
+            /* aplica style a los a dento del nav */
+            nav a {
+                color: white;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 20px;
+            }
+            /* hago que este una cabaña al lado de la otra */
+            .card-container {
+                display: flex;
+                gap: 20px; /* espacio entre los artículos */
+            }
+            .footer {
+                display: flex;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <!-- span aplica style en una sola linea -->
+                <span class="logo">Cabaña sql</span>
+                <div class="links">
+                    <a href="#complejo">El Complejo</a>
+                    <a href="#ubicacion">Ubicación</a>
+                    <a href="#cabañas">Las Cabañas</a>
+                    <a href="#consultas">Consultas</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="inicio">
+                <h1>Cabañas SQL</h1>
+                <h2>Descubri el poder de las Relaciones</h2>
+                <div class="card-container">
+                    <a href="#complejo"><button type="button">Conocenos</button></a>
+                    <a href="#cabañas"><button type="button">Cabañas</button></a>
+                </div>
+            </section>
+            <hr>
+            <section class="complejo" id="complejo">
+                <h2>Conocé Nuestro Complejo</h2>
+                <div class="card-container">
+                    <!-- ATENCION: Todos se llaman card-container -->
+                    <table width="100%">
+                        <tr>
+                            <td>
+                                <p>Ubicado en una calle cerrada contra la montaña,<br>a una cuadra del lago Lacar y a cuatro del<br>centro de la ciudad, es el lugar ideal para<br>descansar estando cerca de todo.<br>Además contamos con:</p>
+                                <ul>
+                                    <li>Picina climatizada</li>
+                                    <li>Quincho cerrado con parrilla</li>
+                                    <li>Cocheras cubiertas</li>
+                                    <li>Juegos infantiles</li>
+                                    <li>Solarium</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <img src="./assets/cabaña.jpg" height="400" alt="Cabaña">
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            <section class="ubicacion" id="ubicacion">
+                <h2>Conoce Nuestra Excelente Ubicación</h2>
+                <div class="card-container">
+                    <table width="100%">
+                        <tr>
+                            <td>
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3049.0738210410864!2d-71.35763162490547!3d-40.162910071912975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96110e6d834f86ef%3A0x3476a3492cfd2772!2sApart%20Rose%20Garden!5e0!3m2!1ses-419!2sar!4v1778590239576!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                                    width="400"
+                                    height="300"
+                                    style="border:0;"
+                                    allowfullscreen=""
+                                    loading="lazy" 
+                                    referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                                <address>Coronel Diaz 1156<br>San Martin de los Andes</address>
+                            </td>
+                            <td>
+                                <p>Vas a estar cerca de todo:<br>Distancia desde el complejo</p>
+                                <ul>
+                                    <li><p>5 minutos de la contanera del lago Lacar.</p></li>
+                                    <li><p>10 minutos del centro civico.</p></li>
+                                    <li><p>30 minutos del cerro Chapelco.</p></li>
+                                    <li><p>5 minutos del inicio de la ruta de 7 Lagos.</p></li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            <section class="cabañas" id="cabañas">
+                <h2>Descubri el placer de descansar como si estuvieras en casa</h2>
+                <div class="card-container">
+                    <article class="cabaña">
+                        <img src="./assets/cabaña1.jpg" height="200" alt="Cabaña para 2 y 3 personas">
+                        <h4>Cabaña para 2 y 3 personas</h4>
+                        <p>Un refugio ideal para parejas o pequeñas familias<br>que buscan tranquilidad y confort</p>
+                        <ul>
+                            <li><p>20m2</p></li>
+                            <li><p>Ambiente climatizado</p></li>
+                            <li><p>Caja de seguridad</p></li>
+                        </ul>
+                        <ul>
+                            <li><p>Wifi de alta velocidad</p></li>
+                            <li><p>Cocina completa</p></li>
+                            <li><p>Baño equipado</p></li>
+                        </ul>
+                        <a href="./cabaña 2 o 3.html" target="_blank">Ver detalles</a>
+                        <a href="#consultas"><button type="button">Consultar</button></a>
+                        <div style="height: 30px;"></div>
+                    </article>
+                    <article class="cabaña">
+                        <img src="./assets/cabaña1.jpg" height="200" alt="Cabaña para 2 y 3 personas">
+                        <h4>Cabaña para 2 y 3 personas</h4>
+                        <p>Un refugio ideal para parejas o pequeñas familias<br>que buscan tranquilidad y confort</p>
+                        <ul>
+                            <li><p>20m2</p></li>
+                            <li><p>Ambiente climatizado</p></li>
+                            <li><p>Caja de seguridad</p></li>
+                        </ul>
+                        <ul>
+                            <li><p>Wifi de alta velocidad</p></li>
+                            <li><p>Cocina completa</p></li>
+                            <li><p>Baño equipado</p></li>
+                        </ul>
+                        <a href="./cabaña 2 o 3.html" target="_blank">Ver detalles</a>
+                        <a href="#consultas"><button type="button">Consultar</button></a>
+                        <div style="height: 30px;"></div>
+                    </article>
+                    <article class="cabaña">
+                        <img src="./assets/cabaña1.jpg" height="200" alt="Cabaña para 2 o 3 personas">
+                        <h4>Cabaña para 2 y 3 personas</h4>
+                        <p>Un refugio ideal para parejas o pequeñas familias<br>que buscan tranquilidad y confort</p>
+                        <ul>
+                            <li><p>20m2</p></li>
+                            <li><p>Ambiente climatizado</p></li>
+                            <li><p>Caja de seguridad</p></li>
+                        </ul>
+                        <ul>
+                            <li><p>Wifi de alta velocidad</p></li>
+                            <li><p>Cocina completa</p></li>
+                            <li><p>Baño equipado</p></li>
+                        </ul>
+                        <a href="./cabaña 2 o 3.html" target="_blank">Ver detalles</a>
+                        <a href="#consultas"><button type="button">Consultar</button></a>
+                        <div style="height: 30px;"></div>
+                    </article>
+                </div>
+            </section>
+            <section class="consultas" id="consultas">
+                <h2>Consulta sobre disponibilidad</h2>
+                <form action="" method="POST" id="formularios">
+                    <table width="100%" cellspacing="10">
+                        <tr>
+                            <td><b>Fecha de ingreso</b></td>
+                            <td><b>Fecha de salida</b></td>
+                            <td width="200"><b>Adultos</b></td>
+                            <td width="200"><b>Menores</b></td>
+                        </tr>
+                        <tr>
+                            <td><input type="date" id="ingreso" name="fecha_ingreso" style="width:100%"/></td>
+                            <td><input type="date" id="salida" name="fecha_salida" style="width:100%"/></td>
+                            <td><input type="number" id="adultos" name="adultos" placeholder="2" style="width:100%"/></td>
+                            <td><input type="number" id="menores" name="menores" placeholder="1" style="width:100%"/></td>
+                        </tr>
+                        <tr>
+                            <td colspan="1.3"><b>Nombre completo</b></td>
+                            <td colspan="1.3"><b>Telefono</b></td>
+                            <td colspan="1.3"><b>Email</b></td>
+                        </tr>
+                        <tr>
+                            <td colspan="1.3"><input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" style="width:100%"/></td>
+                            <td colspan="1.3"><input type="tel" id="telefono" name="telefono" placeholder="Ingrese su telefono" style="width:100%"/></td>
+                            <td colspan="1.3"><input type="email" id="email" name="email" placeholder="Ingrese su email" style="width: 100%"/></td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"><b>Mensaje</b></td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td colspan="3"><textarea id="mensaje" name="mensaje" placeholder="Ingrese su consulta" style="width:100%; height:90px;"></textarea></td>
+                            <td valign="bottom"><button type="button" style="width:100%; height:90px;">Consultar</button></td>
+                        </tr>
+                    </table>
+                    </form>
+            </section>
+            <hr>
+            <footer class="footer">
+                <div>
+                    <img src="./assets/logo.jpg" height="150" alt="logo">
+                    <h2>Cabaña SQL</h2>
+                </div>
+                <ul>
+                    <h3>Contacto</h3>
+                    <li><p>Cabañas@sma.com.ar</p></li>
+                    <li><p>2944 -202020</p></li>
+                    <li><p>2944 -202020</p></li>
+                    <li><p>Coronel Diaz 1156</p></li>
+                </ul>
+            </footer>
+        </main>
+    </body>
+</html>
